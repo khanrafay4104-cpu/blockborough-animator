@@ -1,0 +1,13 @@
+{
+  "name": "blockborough-animator",
+  "version": "0.1.0",
+  "description": "Make vertical animated story shorts with blocky 3D characters, in plain JavaScript.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "timing": "node tools/timing.mjs",
+    "stills": "node render.mjs still",
+    "film": "node render.mjs film"
+  },
+  "dependencies": { "playwright-core": "^1.66.1", "three": "^0.188.0" }
+}

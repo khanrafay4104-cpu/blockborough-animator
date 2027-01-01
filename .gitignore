@@ -1,0 +1,8 @@
+node_modules/
+out/
+.venv/
+*.onnx
+voices-*.bin
+.env
+.DS_Store
+__pycache__/
